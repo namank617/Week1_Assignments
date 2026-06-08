@@ -1,0 +1,210 @@
+body {
+    background-color: #F3EDE2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 40px 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.back-home-btn {
+    position: absolute;
+    top: 35px;
+    left: 40px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B3526;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background-color: transparent;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    z-index: 10;
+}
+
+.back-home-btn .arrow {
+    font-size: 22px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.back-home-btn:hover {
+    color: #E2A332;
+    background-color: rgba(11, 53, 38, 0.05);
+    box-shadow: 0 4px 12px rgba(11, 53, 38, 0.03);
+}
+
+.back-home-btn:hover .arrow {
+    transform: translateX(-6px);
+}
+
+.about-page-container {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 60px;
+    max-width: 1050px;
+    width: 100%;
+    align-items: center;
+}
+
+.about-card-wrapper {
+    background: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(11, 53, 38, 0.12);
+    border: 4px solid #FFFFFF;
+}
+
+.mac-window-header {
+    background: #FFFFFF;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mac-dots {
+    display: flex;
+    gap: 8px;
+}
+
+/* MacBook upper window dots */
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.dot.red { background: #FF5F56; }
+.dot.yellow { background: #FFBD2E; }
+.dot.green { background: #27C93F; }
+
+.window-title {
+    font-size: 15px;
+    color: #0B3526;
+    font-weight: 600;
+    opacity: 0.5;
+}
+
+/* PHOTO CORRECTION: Added top padding to push image downwards */
+.about-image-box {
+    width: 100%;
+    height: 500px;
+    background: #EAEAEA;
+    border-radius: 0 0 14px 14px; /* Sirf niche ke corners round rahenge */
+    overflow: hidden;
+    padding-top: 0; /* Saara extra space khatam */
+    display: flex;
+}
+
+.about-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center; /* Image upar se cleanly align hogi */
+    display: block;
+}
+
+/* RIGHT SIDE: CONTENT AREA (Deep Green and Accent Yellow) */
+.about-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.about-main-title {
+    font-size: 46px;
+    font-weight: 800;
+    color: #0B3526; /* Deep Green heading */
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.highlight-name {
+    color: #E2A332; /* Golden/Yellow Name */
+}
+
+/* Cross Pattern stylized with brand colors */
+.cross-pattern {
+    font-family: monospace;
+    color: #E2A332; /* Yellow cross icons like reference image */
+    opacity: 0.4;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 4px;
+}
+
+.about-bio-text {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    font-weight: 500;
+}
+
+/* Contact Section Styling */
+.contact-divider-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B3526; /* Deep Green */
+    margin-bottom: 5px;
+}
+
+/* GAP CLOSING: Reduced margin-bottom to shift content up */
+.contact-line {
+    border: 0;
+    height: 2px;
+    background-color: #0B3526;
+    margin-bottom: 10px; 
+}
+
+/* FOOTER INFO ICONS (Clean layout matching previous rules) */
+.about-footer-info {
+    display: flex;
+    gap: 40px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* NEW ICON STYLING: Sets Font Awesome icons to gold theme */
+.info-icon-new {
+    font-size: 20px;
+    color: #E2A332; /* Pure Golden Accent color */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+}
+
+.info-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B3526;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* RESPONSIVE SETUP FOR TABLETS & MOBILE */
+@media (max-width: 900px) {
+    body { padding-top: 100px; }
+    .back-home-btn { top: 25px; left: 25px; }
+    .about-page-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .about-card-wrapper { max-width: 380px; margin: 0 auto; }
+    .about-header-flex { flex-direction: column; gap: 15px; }
+    .cross-pattern { display: none; } /* Mobile par cleanly hide ho jayega */
+    .about-footer-info { flex-direction: column; gap: 15px; }
+}
+

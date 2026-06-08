@@ -1,0 +1,186 @@
+body {
+    background-color: #F3EDE2;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 0 20px; /* Zero top/bottom padding to maximize space */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow: hidden; /* Removes vertical and horizontal scrollbars completely */
+}
+
+.back-home-btn {
+    position: absolute;
+    top: 35px;
+    left: 40px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B3526;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background-color: transparent;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    z-index: 10;
+}
+
+.back-home-btn .arrow {
+    font-size: 22px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.back-home-btn:hover {
+    color: #E2A332;
+    background-color: rgba(11, 53, 38, 0.05);
+    box-shadow: 0 4px 12px rgba(11, 53, 38, 0.03);
+}
+
+.back-home-btn:hover .arrow {
+    transform: translateX(-6px);
+}
+
+/* MAIN CONTAINER GRID - SHIFTED HIGHLY UPWARDS */
+.project-page-container {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 60px;
+    max-width: 1140px;
+    width: 100%;
+    align-items: center;
+    margin-top: -40px; /* Strong negative margin shifts the whole block up */
+}
+
+/* --- LEFT MEDIA COLUMN --- */
+.project-left-media {
+    width: 100%;
+    height: 400px;
+}
+
+.media-frame-wrapper {
+    width: 100%;
+    height: 480px;
+    background: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 25px 55px rgba(11, 53, 38, 0.08);
+    border: 6px solid #FFFFFF;
+}
+
+.media-frame-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* --- RIGHT CONTENT SIDE TYPOGRAPHY --- */
+.project-right-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-heading-tag {
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #E2A332;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.main-project-heading {
+    font-size: 46px;
+    font-weight: 800;
+    color: #0B3526;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.highlight-title {
+    color: #E2A332;
+}
+
+/* Two Column Split Description */
+.project-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 25px;
+}
+
+.col-section-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #0B3526;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.project-desc-para {
+    font-size: 14.5px;
+    color: #444444;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* NEW: PROJECT HIGHLIGHTS FEATURE ITEMS */
+.project-highlights-section {
+    border-top: 1px solid rgba(11, 53, 38, 0.1);
+    padding-top: 20px;
+    margin-top: 5px;
+}
+
+.highlights-flex-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    padding: 10px 18px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(11, 53, 38, 0.03);
+}
+
+.highlight-item i {
+    color: #E2A332; /* Beautiful Yellow icons */
+    font-size: 14px;
+}
+
+.highlight-item span {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #0B3526;
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+@media (max-width: 1024px) {
+    body { overflow-y: auto; height: auto; padding: 40px 20px; }
+    .project-page-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-top: 40px;
+    }
+    .media-frame-wrapper {
+        height: 360px;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+    .highlights-flex-row {
+        justify-content: center;
+    }
+}
+
