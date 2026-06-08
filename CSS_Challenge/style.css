@@ -1,0 +1,150 @@
+/* Base Styling & Fonts Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ebdcd0; 
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.challenge-container {
+    max-width: 1100px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Luxury Editorial Typography */
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: #3d1e14;
+    line-height: 0.9;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+}
+
+.main-title .subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 2.8rem;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    color: #8c6d58;
+}
+
+/* --- Flexbox Layout Container --- */
+.card-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+}
+
+/* Base Card Design (Editorial Post Vibe) */
+.testimonial-card {
+    border-radius: 0px;
+    padding: 45px 35px;
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(61, 30, 20, 0.1);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+/* Dark Espresso Theme Card */
+.theme-light {
+    background-color: #3d1e14; /* Deep Bold Brown */
+    color: #f2eae1; /* Soft Cream Text */
+}
+
+/* Caramel Gold Theme Card */
+.theme-dark {
+    background-color: #cfab8c; /* Warm Rich Caramel */
+    color: #3d1e14; /* Dark Text */
+}
+
+/* Milk Cream Theme Card */
+.theme-muted {
+    background-color: #d1c0b2;
+    color: #3d1e14; 
+}
+
+/* User Avatar / Profile Styling */
+.avatar-container {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 25px;
+    border: 3px solid rgba(242, 234, 225, 0.4);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.theme-light .avatar-container {
+    border-color: rgba(242, 234, 225, 0.3);
+}
+
+.theme-dark .avatar-container {
+    border-color: #3d1e14;
+}
+
+.theme-muted .avatar-container {
+    border-color: #3d1e14;
+}
+
+.user-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transform: scale(1.2);
+    transform-origin: top center;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* User Name */
+.user-name {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* --- Hover Animation (Task Requirement) --- */
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 45px rgba(61, 30, 20, 0.2);
+    cursor: pointer;
+}
+
+/* --- Responsive Layout (Mobile View) --- */
+@media (max-width: 768px) {
+    .card-wrapper {
+        flex-direction: column;
+    }
+}
+
